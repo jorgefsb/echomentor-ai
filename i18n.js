@@ -6,6 +6,7 @@
 
   /* Spanish source -> [English, Romanian] */
   var T = {
+    'Saltar al contenido': ['Skip to content', 'Sari la conținut'],
     'EchoMentor AI, inicio': ['EchoMentor AI, home', 'EchoMentor AI, acasă'],
     'Secciones': ['Sections', 'Secțiuni'],
     'Idioma': ['Language', 'Limba'],
@@ -57,6 +58,12 @@
     '¿Y si quiero que la luz parpadee?': ['What if I want the light to flicker?', 'Și dacă vreau ca lumina să clipească?'],
     'Con un Timeline. Lo vemos en el pizarrón en un momento.': ['With a Timeline. We’ll see it on the whiteboard in a moment.', 'Cu un Timeline. Îl vedem pe tablă imediat.'],
     'Pregunta lo que quieras, con texto o voz': ['Ask anything, by text or voice', 'Întreabă orice, în scris sau cu vocea'],
+    'Aprendizaje adaptativo con IA · UETC': ['Adaptive AI learning · UETC', 'Învățare adaptivă cu AI · UETC'],
+    'arma el curso a tu medida': ['builds the course around you', 'îți construiește cursul pe măsura ta'],
+    'Para miembros del Club UETC y para quien se quiere unir.': ['For Club UETC members and anyone who wants to join.', 'Pentru membrii Club UETC și pentru cine vrea să se alăture.'],
+    'Escribes quién eres y qué quieres aprender: sales con temario, clases con voz, pizarrón y actividades.': ['You type who you are and what you want to learn: you get a syllabus, voiced lessons, a whiteboard and activities.', 'Scrii cine ești și ce vrei să înveți: pleci cu programă, lecții cu voce, tablă și activități.'],
+    'Ya soy miembro': ['I already have a code', 'Am deja un cod'],
+    'Beta. Unirte al Club es gratis. · by UETC · Arden A.C.': ['Beta. Joining the Club is free. · by UETC · Arden A.C.', 'Beta. Înscrierea în Club e gratuită. · by UETC · Arden A.C.'],
     ', tu salón de clases con IA': [', your AI classroom', ', sala ta de clasă cu AI'],
     'Escribe qué quieres aprender y arma el curso completo: temario, clases con voz, pizarrón y actividades. Todo adaptado a quien eres.': ['Type what you want to learn and it builds the whole course: syllabus, voiced lessons, whiteboard and activities. All adapted to who you are.', 'Scrie ce vrei să înveți și construiește tot cursul: programă, lecții cu voce, tablă și activități. Totul adaptat la cine ești.'],
     'Ver cómo funciona': ['See how it works', 'Vezi cum funcționează'],
@@ -174,9 +181,10 @@
 
   var DATA = {
     es: {
-      htmlLang: 'es-MX', langTag: 'es-MX',
-      title: 'EchoMentor AI · Plataforma de aprendizaje adaptativo con IA · by UETC',
-      desc: 'Tu salón de clases con IA. Escribe qué quieres aprender y EchoMentor AI arma el curso: temario, clases con voz, pizarrón y actividades, adaptado a quien eres. Beta para miembros del Club UETC.',
+      htmlLang: 'es-MX', langTag: 'es-MX', ogLocale: 'es_MX',
+      title: 'EchoMentor AI · Aprendizaje adaptativo con IA · UETC',
+      desc: 'Plataforma de aprendizaje adaptativo con IA de UETC. Para miembros del Club UETC y para quien se quiere unir. Escribes quién eres y qué quieres aprender: sales con temario, clases con voz, pizarrón y actividades.',
+      ogDesc: 'Para el Club UETC: escribes quién eres y EchoMentor arma tu curso. Temario, clases con voz, pizarrón y actividades.',
       caption: 'Cuando el jugador entra al área, el evento se dispara. Lo conectamos a la luz y listo: tu primer interruptor.',
       topic: 'Quiero hacer mi primer nivel en Unreal Engine 5',
       profiles: {
@@ -193,9 +201,10 @@
       sim: { max: 'Altura máxima: ', reach: 'Alcanzas la plataforma.', short: function (n) { return 'Te faltan ' + n + ' cm.'; }, note: ' Gravedad por defecto de Unreal: 980 cm/s².' }
     },
     en: {
-      htmlLang: 'en', langTag: 'EN',
-      title: 'EchoMentor AI · Adaptive AI learning platform · by UETC',
-      desc: 'Your AI classroom. Type what you want to learn and EchoMentor AI builds the course: syllabus, voiced lessons, whiteboard and activities, adapted to who you are. Beta for Club UETC members.',
+      htmlLang: 'en', langTag: 'EN', ogLocale: 'en_US',
+      title: 'EchoMentor AI · Adaptive AI learning · UETC',
+      desc: 'UETC adaptive AI learning platform. For Club UETC members and anyone who wants to join. You type who you are and what you want to learn: you get a syllabus, voiced lessons, a whiteboard and activities.',
+      ogDesc: 'For Club UETC: you type who you are and EchoMentor builds your course. Syllabus, voiced lessons, whiteboard and activities.',
       caption: 'When the player walks into the area, the event fires. We connect it to the light and that’s it: your first switch.',
       topic: 'I want to make my first level in Unreal Engine 5',
       profiles: {
@@ -212,9 +221,10 @@
       sim: { max: 'Max height: ', reach: 'You reach the platform.', short: function (n) { return 'You are ' + n + ' cm short.'; }, note: ' Unreal’s default gravity: 980 cm/s².' }
     },
     ro: {
-      htmlLang: 'ro', langTag: 'RO',
-      title: 'EchoMentor AI · Platformă de învățare adaptivă cu AI · by UETC',
-      desc: 'Sala ta de clasă cu AI. Scrie ce vrei să înveți și EchoMentor AI construiește cursul: programă, lecții cu voce, tablă și activități, adaptate la cine ești. Beta pentru membrii Club UETC.',
+      htmlLang: 'ro', langTag: 'RO', ogLocale: 'ro_RO',
+      title: 'EchoMentor AI · Învățare adaptivă cu AI · UETC',
+      desc: 'Platformă de învățare adaptivă cu AI de la UETC. Pentru membrii Club UETC și pentru cine vrea să se alăture. Scrii cine ești și ce vrei să înveți: pleci cu programă, lecții cu voce, tablă și activități.',
+      ogDesc: 'Pentru Club UETC: scrii cine ești și EchoMentor îți construiește cursul. Programă, lecții cu voce, tablă și activități.',
       caption: 'Când jucătorul intră în zonă, evenimentul se declanșează. Îl legăm de lumină și gata: primul tău întrerupător.',
       topic: 'Vreau să fac primul meu nivel în Unreal Engine 5',
       profiles: {
